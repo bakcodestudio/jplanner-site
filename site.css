@@ -261,3 +261,36 @@ section.blk.tight { padding: 48px 0 72px; }
   .foot .links a { white-space: nowrap; }
   .foot { padding-bottom: 84px; }
 }
+
+/* 요금제 3단 · 설명서 받기 (2026-12-14b) */
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
+.plan { position: relative; border: 1px solid var(--line); border-radius: 10px; padding: 28px 26px; background: #fff; display: flex; flex-direction: column; }
+.plan h3 { margin: 0; font-size: 19px; }
+.plan .amt { font-size: 30px; font-weight: 800; letter-spacing: -.03em; margin: 10px 0 6px; }
+.plan .amt small { font-size: 15px; font-weight: 600; color: var(--muted); }
+.plan > p { color: var(--sub); font-size: 15px; margin: 0 0 6px; min-height: 48px; }
+.plan s { color: var(--muted); }
+.plan ul { margin: 12px 0 22px; padding: 0; list-style: none; flex: 1; }
+.plan li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; color: var(--sub); }
+.plan .btn { text-align: center; }
+.plan.best { border: 2px solid #14203a; box-shadow: 0 14px 34px rgba(20,32,58,.10); }
+.plan .tag { position: absolute; top: -13px; left: 24px; background: #e0473a; color: #fff; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+.price-note { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.price-note p { margin: 0; color: var(--sub); font-size: 15px; }
+.price-note p > b:first-child { display: block; color: var(--ink, #14203a); margin-bottom: 4px; }
+.docs { margin-top: 26px; display: grid; gap: 14px; width: 100%; justify-self: stretch; }
+.docs .mdoc { width: 100%; box-sizing: border-box; }
+.mdoc { display: grid; grid-template-columns: 64px 1fr auto; gap: 18px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; background: #fff; }
+.mdoc .ic { width: 56px; height: 64px; border-radius: 8px; background: #c0353b; color: #fff; font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+.mdoc .ic.img { background: #2b6cb0; }
+.mdoc h3 { margin: 0 0 4px; font-size: 18px; }
+.mdoc h3 small { font-size: 13.5px; font-weight: 600; color: var(--muted); margin-left: 6px; }
+.mdoc p { margin: 0; color: var(--sub); font-size: 15px; }
+@media (max-width: 860px) {
+  .plans, .price-note { grid-template-columns: 1fr; }
+  .plans { gap: 26px; }
+  .plan > p { min-height: 0; }
+  .mdoc { grid-template-columns: 48px 1fr; }
+  .mdoc .ic { width: 48px; height: 56px; }
+  .mdoc .btn { grid-column: 1 / -1; text-align: center; }
+}
