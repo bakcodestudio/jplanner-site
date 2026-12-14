@@ -231,8 +231,8 @@ section.blk.tight { padding: 48px 0 72px; }
 .free a { display: block; border: 1px solid var(--line); border-radius: 8px; padding: 28px; background: #fff; text-decoration: none; }
 .free a:hover { border-color: var(--navy); }
 .free b { display: block; font-size: 20px; margin-bottom: 6px; }
-.free span { color: var(--sub); font-size: 15.5px; }
-.free i { display: inline-block; margin-top: 14px; font-style: normal; font-weight: 700; color: var(--navy); font-size: 15px; }
+.free span { display: block; color: var(--sub); font-size: 15.5px; }
+.free i { display: block; margin-top: 14px; font-style: normal; font-weight: 700; color: var(--navy); font-size: 15px; }
 
 @media (max-width: 900px) {
   .top .wrap { flex-wrap: wrap; height: auto; padding-top: 12px; gap: 10px 16px; }
