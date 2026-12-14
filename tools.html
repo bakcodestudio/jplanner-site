@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보험나이 · 상령일 계산기, 실손보험 세대 확인, 보험금 청구 기한 | 제이플래너</title>
+<meta name="description" content="보험설계사와 고객을 위한 무료 보험 계산 도구. 보험나이와 상령일 계산, 실손의료보험 세대 확인, 보험료 총 납입액 계산, 보험금 청구 기한 계산.">
+<link rel="canonical" href="https://jplanner.co.kr/tools.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/logo.svg" alt=""><span><b>제이플래너</b><small>J PLANNER</small></span></a>
+  <nav class="nav">
+    <a href="index.html#features">프로그램 소개</a>
+    <a href="callcenter.html">보험사 고객센터</a>
+    <a href="tools.html" class="on">보험 계산 도구</a>
+    <a href="index.html#price">이용 요금</a>
+  </nav>
+  <a class="btn dark sm" href="index.html#download">프로그램 받기</a>
+</div></header>
+
+<section class="page-h"><div class="wrap">
+  <p class="eyebrow">보험 계산 도구</p>
+  <h1>상담할 때 바로 쓰는 보험 계산기</h1>
+  <p>설치 없이 이 페이지에서 바로 계산합니다. 입력한 내용은 어디에도 저장되거나 전송되지 않습니다.</p>
+  <div class="tl-jump"><a href="#age">보험나이 · 상령일</a><a href="#silson">실손보험 세대</a><a href="#total">총 납입 보험료</a><a href="#claim">보험금 청구 기한</a><a href="#docs">청구 서류</a></div>
+</div></section>
+
+<section class="blk tight"><div class="wrap tl-grid">
+
+  <div class="tl-card" id="age">
+    <h2>보험나이 · 상령일 계산</h2>
+    <p class="tl-d">보험나이는 만 나이에서 생일이 지난 지 6개월이 넘으면 한 살을 더합니다. 보험나이가 바뀌는 날(상령일)이 지나면 보험료가 오를 수 있어, 그 전에 가입하는 것이 유리할 수 있습니다.</p>
+    <label>생년월일<input type="date" id="ageBirth"></label>
+    <label>기준일<input type="date" id="ageBase"></label>
+    <div class="tl-out" id="ageOut">생년월일을 넣으면 계산합니다.</div>
+  </div>
+
+  <div class="tl-card" id="silson">
+    <h2>실손의료보험 세대 확인</h2>
+    <p class="tl-d">실손보험은 가입 시기에 따라 보장 방식과 자기부담금이 다릅니다. 가입일(최초 계약일)을 넣으면 몇 세대인지 알려 드립니다.</p>
+    <label>실손보험 가입일<input type="date" id="silDate"></label>
+    <div class="tl-out" id="silOut">가입일을 넣으면 확인합니다.</div>
+    <table class="tl-t">
+      <tr><th>1세대</th><td>2009년 9월까지 가입</td></tr>
+      <tr><th>2세대</th><td>2009년 10월 ~ 2017년 3월</td></tr>
+      <tr><th>3세대</th><td>2017년 4월 ~ 2021년 6월</td></tr>
+      <tr><th>4세대</th><td>2021년 7월부터</td></tr>
+    </table>
+    <p class="tl-s">같은 세대 안에서도 상품과 갱신 시점에 따라 보장 내용이 다를 수 있습니다. 정확한 내용은 증권과 약관으로 확인하세요.</p>
+  </div>
+
+  <div class="tl-card" id="total">
+    <h2>총 납입 보험료 계산</h2>
+    <p class="tl-d">월 보험료와 납입 기간으로 전체 납입액을 계산하고, 계약일을 넣으면 지금까지 낸 금액과 앞으로 낼 금액을 나눠 보여 드립니다.</p>
+    <label>월 보험료 (원)<input type="text" inputmode="numeric" id="totM" placeholder="예: 85,000"></label>
+    <label>납입 기간<select id="totY"><option value="10">10년납</option><option value="15">15년납</option><option value="20" selected>20년납</option><option value="25">25년납</option><option value="30">30년납</option></select></label>
+    <label>계약일 (선택)<input type="date" id="totStart"></label>
+    <div class="tl-out" id="totOut">월 보험료를 넣으면 계산합니다.</div>
+  </div>
+
+  <div class="tl-card" id="claim">
+    <h2>보험금 청구 기한 계산</h2>
+    <p class="tl-d">보험금 청구권은 3년 동안 행사하지 않으면 시효로 사라집니다 (상법 제662조). 사고일 · 진단일을 넣으면 언제까지 청구해야 하는지 알려 드립니다.</p>
+    <label>사고일 · 진단일<input type="date" id="clDate"></label>
+    <div class="tl-out" id="clOut">날짜를 넣으면 계산합니다.</div>
+    <p class="tl-s">시효가 시작되는 날은 보험 종류와 상황에 따라 다르게 판단될 수 있습니다. 기한이 가까우면 서둘러 보험회사에 문의하세요.</p>
+  </div>
+
+  <div class="tl-card wide" id="docs">
+    <h2>보험금 청구 기본 서류</h2>
+    <p class="tl-d">보험회사와 청구 금액에 따라 필요한 서류가 다릅니다. 아래는 많이 쓰는 기본 서류이며, 정확한 목록은 보험회사 고객센터에서 확인하세요.</p>
+    <div class="tl-docs">
+      <div><b>공통</b><ul><li>보험금 청구서 (보험회사 양식)</li><li>신분증 사본</li><li>보험금 받을 통장 사본</li></ul></div>
+      <div><b>통원 치료 (실손)</b><ul><li>진료비 계산서 · 영수증</li><li>진료비 세부내역서 (비급여 포함 시)</li><li>처방전 또는 약제비 영수증</li></ul></div>
+      <div><b>입원 · 수술</b><ul><li>입 · 퇴원 확인서</li><li>진단서 또는 소견서 (진단명 · 질병코드 포함)</li><li>수술 확인서</li></ul></div>
+      <div><b>진단비 (암 · 뇌 · 심장 등)</b><ul><li>진단서 (질병코드 포함)</li><li>조직검사 결과지 등 확진 근거 자료</li></ul></div>
+    </div>
+    <p class="tl-s">보험회사 전화번호는 <a href="callcenter.html">보험사 고객센터</a>에서 찾을 수 있습니다.</p>
+  </div>
+
+</div></section>
+
+<section class="blk alt tight"><div class="wrap tl-promo">
+  <div><b>고객별로 정리하고 리포트까지 만들고 싶다면</b><p>제이플래너는 증권 정리, 보장분석표, 상령일 알림, 보험금 청구 계산을 고객별로 관리하는 설계사용 프로그램입니다.</p></div>
+  <a class="btn dark" href="index.html">제이플래너 알아보기</a>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="links"><a href="index.html">처음으로</a><a href="callcenter.html">보험사 고객센터</a><a href="tools.html">보험 계산 도구</a><a href="https://open.kakao.com/o/sa7Jer1i" target="_blank" rel="noopener">카카오톡 상담</a><a href="terms.html">이용약관</a><a href="privacy.html"><b>개인정보처리방침</b></a></div>
+  <div class="co"><span>상호 박코드(BAKCODE)</span><span>대표 박천호</span><span>연락처 010-8561-8778</span></div>
+  <div style="margin-top:8px">© 2026 박코드 BAKCODE. All rights reserved.</div>
+</div></footer>
+<script src="js/tools.js"></script>
+<a class="kakao-fab" href="https://open.kakao.com/o/sa7Jer1i" target="_blank" rel="noopener" aria-label="카카오톡 1:1 상담"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.76-.15.53-.97 3.4-1 3.62 0 0-.02.17.09.24.11.06.24.01.24.01.32-.04 3.66-2.4 4.24-2.81.57.08 1.16.12 1.77.12 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>카톡 상담</span></a>
+</body>
+</html>
