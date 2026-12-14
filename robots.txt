@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jplanner.co.kr/sitemap.xml
